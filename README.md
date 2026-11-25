@@ -35,7 +35,7 @@ Just head over the [releases](https://github.com/peltho/tufw/releases) page and 
 
 For instance: ```sudo apt install tufw_0.1.0_linux_amd64.deb```
 
-You can also find this package on **AUR** for archlinux users: ```yaourt -S tufw-git```
+You can also find this package on **AUR** for archlinux users: ```yaourt -S tufw-bin```
 
 ## Dependencies
 This package is based on [Bubble Tea](https://github.com/charmbracelet/bubbletea), [Huh](https://github.com/charmbracelet/huh) and [Lip Gloss](https://github.com/charmbracelet/lipgloss). Building from source requires Go 1.26+.
